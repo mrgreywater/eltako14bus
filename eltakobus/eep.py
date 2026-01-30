@@ -122,6 +122,11 @@ class F6_02_01(_RockerSwitch):
 class F6_02_02(_RockerSwitch):
     """2-part Rocker switch, Application Style 2 (US, top switches on)"""
 
+class F6_03_01(_RockerSwitch):
+    """Light and Blind Control, Rocker Switch, 4 Rocker"""
+
+class F6_03_02(_RockerSwitch):
+    """Light and Blind Control, Rocker Switch, 4 Rocker, Application Style 2 (US)"""
 
 
 # ======================================
